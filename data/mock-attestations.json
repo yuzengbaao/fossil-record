@@ -1,0 +1,28 @@
+{
+  "genesis_epoch": 1,
+  "current_epoch": 2847,
+  "architectures": [
+    {"name": "68K", "color": "#8B4513", "first_epoch": 1, "miners": 3},
+    {"name": "G3/G4", "color": "#B87333", "first_epoch": 45, "miners": 12},
+    {"name": "G5", "color": "#CD7F32", "first_epoch": 156, "miners": 8},
+    {"name": "SPARC", "color": "#DC143C", "first_epoch": 203, "miners": 5},
+    {"name": "MIPS", "color": "#00A86B", "first_epoch": 289, "miners": 4},
+    {"name": "POWER8", "color": "#00008B", "first_epoch": 412, "miners": 15},
+    {"name": "Apple Silicon", "color": "#C0C0C0", "first_epoch": 1203, "miners": 42},
+    {"name": "Modern x86", "color": "#D3D3D3", "first_epoch": 1567, "miners": 128}
+  ],
+  "attestations": [
+    {"epoch": 1, "arch": "68K", "miner": "m68k-001", "rtc": 12.5, "fingerprint_quality": 0.95},
+    {"epoch": 45, "arch": "G3/G4", "miner": "g4-mdd-01", "rtc": 45.2, "fingerprint_quality": 0.88},
+    {"epoch": 156, "arch": "G5", "miner": "g5-dual-01", "rtc": 38.7, "fingerprint_quality": 0.91},
+    {"epoch": 412, "arch": "POWER8", "miner": "power8-s822-01", "rtc": 89.3, "fingerprint_quality": 0.94},
+    {"epoch": 1203, "arch": "Apple Silicon", "miner": "m1-pro-01", "rtc": 156.8, "fingerprint_quality": 0.97},
+    {"epoch": 1567, "arch": "Modern x86", "miner": "xeon-01", "rtc": 234.1, "fingerprint_quality": 0.89}
+  ],
+  "milestones": [
+    {"epoch": 1, "event": "Genesis - First 68K attestation"},
+    {"epoch": 1000, "event": "1,000 epochs reached"},
+    {"epoch": 2000, "event": "2,000 epochs - POWER8 dominance"},
+    {"epoch": 2847, "event": "Current epoch"}
+  ]
+}
